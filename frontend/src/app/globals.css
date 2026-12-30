@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-canvas: #f6f7f4;
+    --bg-panel: #ffffff;
+    --bg-muted: #eef0ea;
+    --border-subtle: #dde2d6;
+    --text-primary: #171f10;
+    --text-secondary: #536048;
+  }
+
+  .dark {
+    --bg-canvas: #0d100b;
+    --bg-panel: #141911;
+    --bg-muted: #1c2218;
+    --border-subtle: #283123;
+    --text-primary: #eef2e8;
+    --text-secondary: #9aa78f;
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--text-primary);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(111, 141, 78, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(111, 141, 78, 0.6);
+}
